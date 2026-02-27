@@ -24,9 +24,14 @@
 
 public class PalindromeCheckerApp {
 
+    /**
+     * Application entry point for UC2.
+     *
+     * @param args Command-line arguments
+     */
     public static void main(String[] args) {
 
-        // Hardcoded string
+        // Hardcoded input string
         String input = "madam";
 
         boolean isPalindrome = true;
